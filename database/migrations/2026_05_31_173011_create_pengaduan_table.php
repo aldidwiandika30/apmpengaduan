@@ -16,7 +16,7 @@ return new class extends Migration
             $table->unsignedBigInteger('masyarakat_id');
             $table->unsignedBigInteger('kategori_id');
             $table->date('tanggalpengaduan');
-            $table->text('isipingaduan');
+            $table->text('isipengaduan');
             $table->text('foto');
             $table->enum('status', ['New', 'Process', 'Selesai', 'Di Tolak']);
             $table->timestamps();
